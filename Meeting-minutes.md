@@ -1,0 +1,1 @@
+![2025-01-16_initial-ideas-and-planning](https://github.com/Money-Lens/Money-Lens-App/blob/main/documentation/meeting-minutes/2025-01-16_initial-ideas-and-planning.md)
