@@ -1,10 +1,10 @@
-### Commit log description message:
+# Commit log description message:
 
 "Feature-UserStory and description of task"
 eg. "implemented login form fields and buttons for UI"
 for feature (Authentication System), user story (Login), subtask (Login UI)
 
-### Branches:
+# Branches:
 
 main - final submission
 
@@ -12,7 +12,7 @@ develop - working branch
 
 feature - a branch for each feature
 
-### Name Conventions
+# Name Conventions
 
 | Identifier Type | Rules | Examples | 
 |-------|-------|-------|
@@ -24,7 +24,7 @@ feature - a branch for each feature
 | Constants | camelCase: the first letter is lowercase and the following words are capitalized<br>or<br>snake_case: words are separated by underscores ( `_ `) and all letters are typically lowercase | const balance<br>const authToken | 
 
 
-### Project Structure
+# Project Structure
 
 ```bash
 Money-Lens-App/
