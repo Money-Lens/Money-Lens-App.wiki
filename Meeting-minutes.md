@@ -1,3 +1,7 @@
+# Meeting Minutes
+
+Below are links to group meeting minutes where we documented our planning, ideas, and task list. We aimed to meet twice for every sprint. 
+
 [2025-01-16_initial-ideas-and-planning](https://github.com/Money-Lens/Money-Lens-App/blob/main/documentation/meeting-minutes/2025-01-16_initial-ideas-and-planning.md)
 
 [2025-01-23_initial-website-layouts](https://github.com/Money-Lens/Money-Lens-App/blob/main/documentation/meeting-minutes/2025-01-23_initial-website-layouts.md)
