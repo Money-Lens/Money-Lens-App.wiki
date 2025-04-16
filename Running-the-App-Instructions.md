@@ -1,20 +1,22 @@
-# 1: Using Docker Containers
+# Ways to Run the App
+
+## 1: Using Docker Containers
 
 - First build the containers with the command `docker-compose up --build -d`
 - When finished using the containers, close them with the command `docker-compose down`
 - The frontend runs on "localhost:3000"
 - The backend runs on "localhost:5001"
 
-# 2: Running Manually
+## 2: Running Manually
 
-## Installation & Running Frontend
+### Installation & Running Frontend
 
 - cd frontend
 - `npm install --legacy-peer-dep`
 - Once in frontend directory, run `npm run dev`
 - Note (Important): please use "--legacy-peer-dep" flag with npm install as shown above.
 
-## Running Backend
+### Running Backend
 
 - cd backend
 - `npm install`
@@ -23,9 +25,9 @@
 - Node: you must .env file that has MONGO_URI=mongodb+srv://<username>:<password>@cluster0.p23io.mongodb.net/Money-Lens-MongoDB?retryWrites=true&w=majority
 - Note: Replace `username` & `password` with actual credentials.
 
-# 3: Running via CD
+## 3: Running via CD
 
-## Overview
+### Overview
 
 The Docker image includes everything needed to run the application. However, instead of manually running the Docker container, we utilize a GitHub Actions CD pipeline that automates the process of building and deploying the image locally.
 
@@ -33,7 +35,7 @@ This pipeline requires:
     - Docker Desktop running
     - GitHub Actions self-hosted runner active on your machine 
 
-## One-Time Setup for Local Testing (First-Time Users)
+### One-Time Setup for Local Testing (First-Time Users)
 
 1. Start Docker Desktop on your machine.  
                                                                                                     
@@ -48,7 +50,7 @@ This pipeline requires:
 
 4. Once done, your terminal should display: “Listening for Jobs”
 
-## For Every New Session
+### For Every New Session
 Each time you want to use the CD pipeline locally:
 - Navigate to the `actions-runner` directory in your terminal                                                                  
 - Start the GitHub Actions runner:	
@@ -60,7 +62,7 @@ Each time you want to use the CD pipeline locally:
 Again, you should see: “Listening for Jobs”. 
 Also, ensure Docker Desktop is running.
 
-## How to Run the Docker Image via CD Pipeline
+### How to Run the Docker Image via CD Pipeline
 
 There are two ways to run the Docker image using the CD pipeline:
 1. Manual Trigger
@@ -85,13 +87,13 @@ This merge will automatically trigger the CD pipeline, which:
 
 Again, make sure the GitHub runner and Docker Desktop are running before merging for this to succeed.
 
-## Test the Deployment
+### Test the Deployment
 
 Once deployed locally, visit:
 🔗 http://localhost:3000/
 This should show the running application.
 
-## Need Help?
+### Need Help?
 
 If you want to test the pipeline but don’t want to go through the setup, you can ask: 
 Sahil Sharma
@@ -110,7 +112,7 @@ The app includes Two-Factor Authentication using Google Authenticator. All neces
 
 See our ![test plan](https://github.com/Money-Lens/Money-Lens-App/blob/main/documentation/Money-Lens_Test-Plan.pdf) for more details.
 
-Unit and Integration:
+## Unit and Integration:
 
 - cd tests
 - `npm install --save-dev jest supertest @jest/globals`
@@ -126,7 +128,7 @@ Run test coverage
 
 - npm run test:coverage
 
-### Test Account for Sign ins
+## Test Account for Sign ins
 
 For Plaid account connection:
 
