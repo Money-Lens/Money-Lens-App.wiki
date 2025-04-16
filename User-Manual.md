@@ -1,4 +1,3 @@
-# User Manual 
 In the following sections are instructions on how to navigate the MoneyLens application for each core feature.
 
 ## Sign In and Sign Up
